@@ -3,7 +3,7 @@
 My structured solutions to Medium and Hard Data Structures & Algorithms problems from **Striver's A2Z DSA Sheet** and **LeetCode**, written in C++ (STL).
 
 ## Current Progress
-- **Total Solved:** 65+ (Focused on Medium & Hard problems)
+- **Total Solved:** 70+ (Focused on Medium & Hard problems)
 - **Active Topic:** Recursion & Backtracking
 - **Next Milestone:** 100 Problems & Weekly Contests (LeetCode / Codeforces)
 
